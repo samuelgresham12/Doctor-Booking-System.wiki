@@ -1,1 +1,1 @@
-1. ``**_Dr Scott vs. Doctor Smith. Who will win?_**``
+**_Dr Scott vs. Doctor Smith. Who will win?_**
